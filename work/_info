@@ -1,0 +1,119 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/questasim64_2021.1/examples
+T_opt
+!s110 1785494415
+VCKl3=5D9C1lIdazUdhhQA0
+04 10 4 work wrapper_tb fast 0
+=1-e02be9052af8-6a6c7b8f-280-eec
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R1
+vRAM
+Z3 !s110 1785494470
+!i10b 1
+!s100 ::bjLMAM_HcMl8P7=J1]h0
+IHdj60kl[@];9]hdZHkh<60
+Z4 dD:/Projects/questasim_projects/Verification Diploma/SPI_with_asynch_one-port_ram
+w1785494385
+8RAM.v
+FRAM.v
+!i122 7
+L0 1 31
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1785494470.000000
+!s107 wrapper_tb.v|SPI_wrapper.v|SPI_slave.v|RAM.v|
+Z8 !s90 -reportprogress|300|RAM.v|SPI_slave.v|SPI_wrapper.v|wrapper_tb.v|+cover|-covercells|
+!i113 0
+Z9 !s102 +cover -covercells
+Z10 o+cover -covercells -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+n@r@a@m
+vSLAVE
+R3
+!i10b 1
+!s100 @QhJbR1ScR^0j2^ob4RfW1
+I;=TF5lzQ:UTKUKU@[hJSS2
+R4
+w1785489276
+8SPI_slave.v
+FSPI_slave.v
+!i122 7
+L0 1 137
+R5
+R6
+r1
+!s85 0
+31
+R7
+Z11 !s107 wrapper_tb.v|SPI_wrapper.v|SPI_slave.v|RAM.v|
+R8
+!i113 0
+R9
+R10
+R2
+n@s@l@a@v@e
+vWRAPPER
+R3
+!i10b 1
+!s100 UHoPL0oSMXBGCn4CB]Fj10
+IO1;XBn=kjAcSK3=hGaC[G0
+R4
+w1784166533
+8SPI_wrapper.v
+FSPI_wrapper.v
+!i122 7
+L0 1 14
+R5
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 0
+R9
+R10
+R2
+n@w@r@a@p@p@e@r
+vwrapper_tb
+R3
+!i10b 1
+!s100 FbFQR@F:STfF``Ffn@T9M3
+IB>_=Wlj>^<e2cFiQ>JJz<1
+R4
+w1785490249
+8wrapper_tb.v
+Fwrapper_tb.v
+!i122 7
+L0 1 97
+R5
+R6
+r1
+!s85 0
+31
+R7
+R11
+R8
+!i113 0
+R9
+R10
+R2
